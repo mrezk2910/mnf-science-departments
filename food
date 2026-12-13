@@ -1,13 +1,39 @@
-{
-  "name": "مطبخ بوزيتف انيرجي",
-  "phone": "01013384850",
-  "images": [
-    "https://drive.google.com/file/d/1r7VxYeFmPx083QuvM9_L86Y2yhKpcU97/view?usp=sharing",
-    "https://drive.google.com/file/d/1uEK62MhjhFgHMjsXZUGGq8GB2-LCkH7s/view?usp=sharing",
-    "https://drive.google.com/file/d/1B6Gu84GRogzYbrKUi-JKqv5TGL6U1PNi/view?usp=sharing",
-    "https://drive.google.com/file/d/1sGiUobhATmq15TGgyfI_ReOUyZjLlfcK/view?usp=sharing",
-    "https://drive.google.com/file/d/1uEK62MhjhFgHMjsXZUGGq8GB2-LCkH7s/view?usp=sharing",
-    "https://drive.google.com/file/d/1B6Gu84GRogzYbrKUi-JKqv5TGL6U1PNi/view?usp=sharing",
-    "https://drive.google.com/file/d/1sGiUobhATmq15TGgyfI_ReOUyZjLlfcK/view?usp=sharing"
-  ]
-}
+[
+  {
+    "name": "مطبخ بوزيتف انيرجي",
+    "phone": "01013384850",
+    "location": "شبين الكوم - المنوفية",
+    "images": [
+      "https://drive.google.com/file/d/1r7VxYeFmPx083QuvM9_L86Y2yhKpcU97/view?usp=sharing",
+      "https://drive.google.com/file/d/1uEK62MhjhFgHMjsXZUGGq8GB2-LCkH7s/view?usp=sharing"
+    ],
+    "menu": [
+      {
+        "name": "محشي ورق عنب",
+        "weight": "350 جرام",
+        "price": "45 جنيه",
+        "ingredients": ["ورق عنب", "أرز", "بصل"]
+      },
+      {
+        "name": "شوربة عدس",
+        "weight": "250 مل",
+        "price": "20 جنيه",
+        "ingredients": "عدس، بصل، كمون"
+      }
+    ]
+  },
+  {
+    "name": "مطبخ أشمون",
+    "phone": "01000000000",
+    "location": "أشمون - المنوفية",
+    "images": [],
+    "menu": []
+  },
+  {
+    "name": "مطبخ بنها",
+    "phone": "01011111111",
+    "location": "بنها - القليوبية",
+    "images": [],
+    "menu": []
+  }
+]

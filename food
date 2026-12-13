@@ -35,6 +35,7 @@
     "name": "مطبخ بنها",
     "phone": "01011111111",
     "location": "بنها - القليوبية",
+    "colleges": ["banha_science", "banha_education"],
     "images": [],
     "menu": []
   }

@@ -3,6 +3,7 @@
     "name": "مطبخ بوزيتف انيرجي",
     "phone": "01013384850",
     "location": "شبين الكوم - المنوفية",
+      "colleges":["mnf_science", "mnf_education", "mnf_agriculture"]     
     "images": [
       "https://drive.google.com/file/d/1r7VxYeFmPx083QuvM9_L86Y2yhKpcU97/view?usp=sharing",
       "https://drive.google.com/file/d/1uEK62MhjhFgHMjsXZUGGq8GB2-LCkH7s/view?usp=sharing"
@@ -26,6 +27,7 @@
     "name": "مطبخ أشمون",
     "phone": "01000000000",
     "location": "أشمون - المنوفية",
+    "colleges" :["ashmoun_specific_education"]  
     "images": [],
     "menu": []
   },

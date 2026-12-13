@@ -1,169 +1,123 @@
 [
   {
     "title": "كورسات مجانية",
-    "content": "https://drive.google.com/drive/folders/1MfQFFl_roN-93_ELnuEDjc16hyjfId8C?usp=drive_link",
+    "content": "https://drive.google.com/drive/folders/1FlbJAG98WZ4ne_IzJSqymZF17z0byECp?usp=sharing",
     "free": true
   },
   {
     "title": "(15 EGP) مبادئ احصاء واحتمالات 1",
-    "content": "https://drive.google.com/drive/folders/1MfQFFl_roN-93_ELnuEDjc16hyjfId8C?usp=drive_link",
-       "free": true
-
+    "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/EsoXjEIDRdBFq1oFfX4pVxcBImqDNOO7YCTRjiQjJ6SYpA",
+    "price": 15
   },
   {
     "title": "(15 EGP) جبر",
-    "content": "https://drive.google.com/drive/folders/1MfQFFl_roN-93_ELnuEDjc16hyjfId8C?usp=drive_link",
-
-       "free": true
+    "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/Ep5Jw76IFexIsUCy3P5wPJIBpIVFRYkggw9couGn3qomJQ?e=J9UPSN",
+    "price": 15
   },
   {
     "title": "تحليل رياضي 2",
-    "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgBrn2wBjB-bQIMDscuTVEtCAVEFlJoDy0_YqZBhW8e_11Y",
-    "allowedUids": [],
-    "allowedEmails": []
+    "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgBrn2wBjB-bQIMDscuTVEtCAVEFlJoDy0_YqZBhW8e_11Y"
   },
   {
     "title": "تحليل رياضي 3",
-    "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgBe3DUZbnefRae2QCzn5ONHAQE_wAU5GOeBe_aUkFNvI6M",
-    "allowedUids": [],
-    "allowedEmails": []
+    "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgBe3DUZbnefRae2QCzn5ONHAQE_wAU5GOeBe_aUkFNvI6M"
   },
   {
     "title": "(10 EGP) جبر مجرد1",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgDPrTuBoFMnRoWCrxTkGA_OAcni1SA80m3puD-J6-BZcwo",
-    "price": 10,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 10
   },
   {
     "title": "(15 EGP) ذكاء اصطناعي 1",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/EroFwmnocPFKp8p0nj4uixEBnZ7MbINx4Do3uB5-zvdMXw",
-    "price": 15,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 15
   },
   {
     "title": "(10 EGP) كهرومغناطيسية",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamedrizk33943_science_menofia_edu_eg/EkDFX1qqZ4FAsfTZ7Z9vK6kBNVu5LfGtf0-Xpgy50yJubg?e=1UtYci",
-    "price": 10,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 10
   },
   {
     "title": "(10 EGP) نظم ملفات",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgCk_POjD4GuT7ojQFYO12FgASg44mY-_5jys3HPoo5Jq9w",
-    "price": 10,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 10
   },
   {
     "title": "(15 EGP) برمجة خطية",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgBptXFIZqJURIjUt_wRB-U-AZPSk-nEIY85m2g26Hxui0E",
-    "price": 15,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 15
   },
   {
     "title": "(20 EGP) رياضيات غير متصلة - ديسكريت",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/EhasHKmtJyFDrU3LilC3r7IB8fLEQ3brwWZ2XLa4CDFAsw",
-    "price": 20,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 20
   },
   {
     "title": "(15 EGP) طرق رياضية",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/EhpqNRy4xNVEhFvXXuVJcpMBOhLiw8mf-37WuNewbLonDw",
-    "price": 15,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 15
   },
   {
     "title": "(20 EGP) نظرية الحاسبات - كومبيلر",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/Erb-MdtHLHBGhBVL2GVut_wBk6DF9gPFqszRH4LPY_fPOQ",
-    "price": 20,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 20
   },
   {
     "title": "(10 EGP) جبر خطي",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/En1ZmMQYASpIs_VnlzYqEqcB-MHc71vwb6R3l3RllDUvNg",
-    "price": 10,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 10
   },
   {
     "title": "هندسة تحليلية 1",
-    "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgC_QKyMbwZGRJeLFJrCXRM7AVwXyTrK4gHmsoo_99assC0",
-    "allowedUids": [],
-    "allowedEmails": []
+    "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgC_QKyMbwZGRJeLFJrCXRM7AVwXyTrK4gHmsoo_99assC0"
   },
   {
     "title": "هندسة تحليلية 2",
-    "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgBTv-IW2uh5SLe3OogKSzo1ATI3dhM5n8ynrD2FDA6Y9yA",
-    "allowedUids": [],
-    "allowedEmails": []
+    "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgBTv-IW2uh5SLe3OogKSzo1ATI3dhM5n8ynrD2FDA6Y9yA"
   },
   {
     "title": "(10 EGP) نظم تشغيل",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/EnPMdZmaCJ1IjjIHEqjM5pgBoRjBUa74HFjTWlpwc3-VVg",
-    "price": 10,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 10
   },
   {
     "title": "(10 EGP) اسس كيمياء فيزيائية",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/EiEw6iCiIN9OsSiS95EiANIBHLKK4uM2z7jGQsjphXxSZw",
-    "price": 10,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 10
   },
   {
     "title": "(15 EGP) معادلات تفاضلية عادية",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/Encf1RbaZ7lJg4kO1TZNsvYB-588ON_akOvNcuZimF_4hA",
-    "price": 15,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 15
   },
   {
     "title": "(30 EGP) تحليل رياضي 1",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/EpJYOWvohxFBvdSDi0YZczQBfhPP2LG-X9g9frwdq3NNXA",
-    "price": 30,
-    "allowedUids": [],
-    "allowedEmails": [rezkmohammed192@gmail.com]
+    "price": 30
   },
   {
     "title": "(10 EGP) دراسات بيئية",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgDxpB0eh7JaSosQb6b_nOEOAadXjeJSsARapckqXyCvDbo",
-    "price": 10,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 10
   },
   {
     "title": "(10 EGP) دراسات اسلامية",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamedrizk33943_science_menofia_edu_eg/EgOXoXMxj49KlIpBLDCnEPoBig_ehNrnim1LbeS27MGVWw?e=qUPmHe",
-    "price": 10,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 10
   },
   {
     "title": "(15 EGP) احصاء",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/ErfjHuJX8uZPnNvAbHt92qsBGNI3vCeNw6ElQvleLkg-Pw",
-    "price": 15,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 15
   },
   {
     "title": "(10 EGP) تصوير ضوئي",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamedrizk33943_science_menofia_edu_eg/EpOCCerY13NDo4m7343GJK0BOFzc0cKIGXaKrvXIIbyCGQ?e=TPtpza",
-    "price": 10,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 10
   },
   {
     "title": "(50 EGP) منطق في علوم الحاسب",
     "content": "https://sciencemenofiaedu-my.sharepoint.com/:f:/g/personal/mohamed_algrawany1701153_science_menofia_edu_eg/IgDS2BvPUgwvR79zSQscLdE2Ack7LWYwec1g04-Nijo2JYY",
-    "price": 50,
-    "allowedUids": [],
-    "allowedEmails": []
+    "price": 50
   }
 ]
